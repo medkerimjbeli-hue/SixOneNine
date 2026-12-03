@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "sixonenine:dried_pepper"
+    },
+    {
+      "item": "sixonenine:dried_pepper"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "sixonenine:harissa",
+    "count": 1
+  }
+}
