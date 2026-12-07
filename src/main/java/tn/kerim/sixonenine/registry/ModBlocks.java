@@ -22,8 +22,9 @@ public final class ModBlocks {
         Registries.BLOCK,
         SixOneNine.id("tabouna_furnace"),
         new TabounaFurnaceBlock(
-            AbstractBlock.Settings.copy(Blocks.FURNACE)
-                .strength(3.5F)
+            AbstractBlock.Settings.copy(Blocks.BLAST_FURNACE)
+                .strength(3.5F, 3.5F)
+                .requiresTool()
                 .luminance(state -> state.get(FurnaceBlock.LIT) ? 13 : 0)
         )
     );

@@ -2,12 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "S S",
-    "S S",
-    "SSS"
+    "###",
+    "# #",
+    "###"
   ],
   "key": {
-    "S": { "item": "minecraft:smooth_stone" }
+    "#": {
+      "item": "minecraft:brick"
+    }
   },
   "result": {
     "id": "sixonenine:tabouna_furnace",
