@@ -10,6 +10,7 @@ import tn.kerim.sixonenine.registry.ModBrewing;
 import tn.kerim.sixonenine.registry.ModEffects;
 import tn.kerim.sixonenine.registry.ModItemGroups;
 import tn.kerim.sixonenine.registry.ModItems;
+import tn.kerim.sixonenine.registry.ModLootTables;
 import tn.kerim.sixonenine.registry.ModPotions;
 
 import org.slf4j.Logger;
@@ -28,6 +29,7 @@ public class SixOneNine implements ModInitializer {
         ModPotions.registerPotions();
         ModItemGroups.registerItemGroups();
         ModBrewing.registerBrewingRecipes();
+        ModLootTables.registerLootTableModifications();
 
         LOGGER.info("619 - Minecraft. Spicy yet Fresh!");
     }
