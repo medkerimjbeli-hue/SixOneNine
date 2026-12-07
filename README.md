@@ -102,15 +102,20 @@ The **Khomsa** is a Tunisian-inspired protective hand amulet.
 
 Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions.
 
-## Development roadmap
+### The Lemon Era
 
-The core Tunisian food and utility features are being implemented incrementally. The next planned feature set is:
+The Lemon Era adds a jungle fruit, a new tree, and a dedicated lemonade brewing station.
 
-- [ ] **Lemons** — add the lemon item and its acquisition.
-- [ ] **Lemonade** — craftable Tunisian-inspired drink.
-- [ ] **Lemonade Brewer** — a dedicated brewing mechanic for the drink.
+- **Lemons** are edible items dropped by Lemon Tree leaves at a rate comparable to vanilla apple drops.
+- **Lemon Trees** are oak-shaped trees with custom Lemon Leaves. They generate naturally in jungle biomes.
+- **Lemon Tree Saplings** drop from leaves and can be planted to grow new Lemon Trees.
+- **Lemonade Maker** is a custom brewing-stand-style block with the familiar three-bottle brewing interface.
+- **Sugar** replaces Blaze Powder as the fuel in the Lemonade Maker.
+- Brew **Water Bottles** with a **Lemon** while supplying **Sugar** as fuel to make Lemonade.
+- **Lemonade** grants the custom beneficial **Tfarchika** effect for **3 minutes**.
+- **Tfarchika** prevents fire damage and increases horizontal swimming speed while the player is swimming.
 
-The feature list will be updated as each system is implemented and tested.
+The Lemon Era implementation is on the `chatgpt/lemon-era` development branch and is awaiting a local Gradle build and in-game verification.
 
 ## Installation
 
@@ -143,6 +148,6 @@ The built mod JAR is generated in `build/libs/`. Use the regular mod JAR, not th
 
 ## Project status
 
-The pepper, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Lemon, Lemonade, and the Lemonade Brewer are the next planned features.
+The pepper, food, Tharhira brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. The Lemon Era code is now staged on its development branch and requires a Gradle build and in-game testing before being considered release-ready.
 
 This is an active development project. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" C ", "CBC", " C "],
+  "key": {
+    "C": {"item": "minecraft:copper_ingot"},
+    "B": {"item": "minecraft:brewing_stand"}
+  },
+  "result": {"id": "sixonenine:lemonade_maker", "count": 1}
+}

@@ -1,7 +1,6 @@
 package tn.kerim.sixonenine.registry;
 
 import tn.kerim.sixonenine.SixOneNine;
-
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -11,8 +10,7 @@ import net.minecraft.text.Text;
 
 public final class ModItemGroups {
     public static final ItemGroup SIXONENINE_GROUP = Registry.register(
-        Registries.ITEM_GROUP,
-        SixOneNine.id("619"),
+        Registries.ITEM_GROUP, SixOneNine.id("619"),
         FabricItemGroup.builder()
             .icon(() -> new ItemStack(ModItems.HARISSA))
             .displayName(Text.literal("619"))
@@ -26,8 +24,10 @@ public final class ModItemGroups {
                 entries.add(ModItems.TABOUNA_DOUGH);
                 entries.add(ModItems.TBOUNA_BREAD);
                 entries.add(ModItems.TABOUNA_FURNACE);
-            })
-            .build()
+                entries.add(ModItems.LEMON);
+                entries.add(ModItems.LEMON_TREE_SAPLING);
+                entries.add(ModItems.LEMONADE_MAKER);
+            }).build()
     );
 
     private ModItemGroups() {}

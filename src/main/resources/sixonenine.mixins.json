@@ -6,12 +6,9 @@
     "ExampleMixin",
     "PlayerEntityMixin",
     "PotionEntityMixin",
-    "MobEntityMixin"
+    "MobEntityMixin",
+    "BrewingStandBlockEntityMixin"
   ],
-  "injectors": {
-    "defaultRequire": 1
-  },
-  "overwrites": {
-    "requireAnnotations": true
-  }
+  "injectors": { "defaultRequire": 1 },
+  "overwrites": { "requireAnnotations": true }
 }

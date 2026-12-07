@@ -8,23 +8,22 @@ import net.minecraft.registry.Registry;
 import net.minecraft.registry.entry.RegistryEntry;
 
 public final class ModPotions {
-    // Tier I: dried pepper brewed into a water bottle, 30 seconds.
     public static final RegistryEntry<Potion> THARHIRA_I = Registry.registerReference(
-        Registries.POTION,
-        SixOneNine.id("tharhira_i"),
+        Registries.POTION, SixOneNine.id("tharhira_i"),
         new Potion(new StatusEffectInstance(ModEffects.THARHIRA, 20 * 30))
     );
-
-    // Tier II: Harissa brewed into an Awkward Potion, 3 minutes.
     public static final RegistryEntry<Potion> THARHIRA_II = Registry.registerReference(
-        Registries.POTION,
-        SixOneNine.id("tharhira_ii"),
+        Registries.POTION, SixOneNine.id("tharhira_ii"),
         new Potion(new StatusEffectInstance(ModEffects.THARHIRA, 20 * 60 * 3))
+    );
+    public static final RegistryEntry<Potion> LEMONADE = Registry.registerReference(
+        Registries.POTION, SixOneNine.id("lemonade"),
+        new Potion(new StatusEffectInstance(ModEffects.TFARCHIKA, 20 * 60 * 3))
     );
 
     private ModPotions() {}
 
     public static void registerPotions() {
-        SixOneNine.LOGGER.info("Registering 619 Tharhira potions...");
+        SixOneNine.LOGGER.info("Registering 619 potions...");
     }
 }

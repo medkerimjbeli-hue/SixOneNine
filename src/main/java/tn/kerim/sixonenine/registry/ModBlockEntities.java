@@ -9,15 +9,10 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 
 public final class ModBlockEntities {
-    public static final BlockEntityType<TabounaFurnaceBlockEntity> TABOUNA_FURNACE =
-        Registry.register(
-            Registries.BLOCK_ENTITY_TYPE,
-            SixOneNine.id("tabouna_furnace"),
-            FabricBlockEntityTypeBuilder.create(
-                TabounaFurnaceBlockEntity::new,
-                ModBlocks.TABOUNA_FURNACE
-            ).build()
-        );
+    public static final BlockEntityType<TabounaFurnaceBlockEntity> TABOUNA_FURNACE = Registry.register(
+        Registries.BLOCK_ENTITY_TYPE, SixOneNine.id("tabouna_furnace"),
+        FabricBlockEntityTypeBuilder.create(TabounaFurnaceBlockEntity::new, ModBlocks.TABOUNA_FURNACE).build()
+    );
 
     private ModBlockEntities() {}
 
