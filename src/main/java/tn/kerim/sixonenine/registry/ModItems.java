@@ -39,9 +39,14 @@ public final class ModItems {
         new ArmorItem(
             CHACHIA_MATERIAL,
             ArmorItem.Type.HELMET,
-            new Item.Settings()
-                .maxDamage(165)
+            new Item.Settings().maxDamage(165)
         )
+    );
+
+    public static final Item KHOMSA = Registry.register(
+        Registries.ITEM,
+        SixOneNine.id("khomsa"),
+        new Item(new Item.Settings())
     );
 
     public static final Item PEPPER = Registry.register(

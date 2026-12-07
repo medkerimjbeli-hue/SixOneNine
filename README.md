@@ -1,8 +1,8 @@
 # SixOneNine
 
-A Fabric mod for **Minecraft 1.21.1** that introduces a small Tunisian-inspired food, farming, and potion system.
+A Fabric mod for **Minecraft 1.21.1** that introduces Tunisian-inspired food, farming, traditions, and culture.
 
-## Current release
+## Current development build
 
 - **Mod ID:** `sixonenine`
 - **Minecraft:** `1.21.1`
@@ -40,28 +40,36 @@ Tharhira is one custom beneficial status effect that combines:
 
 The effect appears as one status effect in the HUD rather than separate Speed and Haste entries.
 
-
 ### Chachia and Warmth
 
 The **Chachia** is a traditional Tunisian-inspired helmet.
 
 - **Recipe:** 5 Red Wool and 1 Dried Pepper.
-
-  ```text
-  WWW
-  WDW
-     
-  ```
-  - `W` = Red Wool
-  - `D` = Dried Pepper
-
 - **Armor points:** 3
 - **Durability:** 165 (same as an Iron Helmet)
 - **Enchantability:** 15
-- **Enchantments:** Supports standard helmet enchantments through enchanting tables and anvils, subject to vanilla enchantment restrictions.
-- Wearing the Chachia continuously grants the **Warmth** status effect.
+- Supports standard helmet enchantments through enchanting tables and anvils, subject to vanilla enchantment restrictions.
+- Wearing the Chachia continuously grants **Warmth**.
 - Warmth reduces freezing damage by **75%**.
 
+### Khomsa
+
+The **Khomsa** is a Tunisian-inspired protective hand amulet.
+
+- **Recipe:** 4 Lapis Lazuli, 4 Glass Blocks, and 1 Ender Pearl.
+
+  ```text
+  L G L
+  G E G
+  L G L
+  ```
+
+  - `L` = Lapis Lazuli
+  - `G` = Glass Block
+  - `E` = Ender Pearl
+- While a Khomsa is carried in the player's main inventory or offhand, vanilla mobs cannot acquire or retain that player as a target from more than **7 blocks** away.
+- The effect applies from any inventory slot; the Khomsa does not need to be held.
+- Moving or dropping the Khomsa out of the inventory disables its protection.
 
 ### Brewing
 
@@ -70,23 +78,17 @@ The **Chachia** is a traditional Tunisian-inspired helmet.
 | Tharhira I | Water Bottle | Dried Pepper | 30 seconds | 15 seconds |
 | Tharhira II | Awkward Potion | Harissa | 3 minutes | 1 minute |
 
-Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions. No separate custom lingering duration is defined in this version.
-
+Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions.
 
 ## Installation
 
 SixOneNine is currently under development. A public playable JAR release is not available yet.
 
-To build and test the mod locally, follow the instructions in **Build from source**.
-
-
-For multiplayer, install the mod and its required dependencies on the server as well as on players' clients where required.
-
 ## Build from source
 
 Requirements: Java 21 and the included Gradle Wrapper.
 
-**Windows (PowerShell):**
+**Windows:**
 
 ```powershell
 .\gradlew.bat build
@@ -109,4 +111,4 @@ The built mod JAR is generated in `build/libs/`. Use the regular mod JAR, not th
 
 ## Project status
 
-This is an early development build (`0.1.0`). Features are being tested and refined. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
+This is an early development build. Features are being implemented and tested. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.

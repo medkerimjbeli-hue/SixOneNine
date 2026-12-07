@@ -22,6 +22,7 @@ public final class ModItemGroups {
                 entries.add(ModItems.PEPPER_SEEDS);
                 entries.add(ModItems.DRIED_PEPPER);
                 entries.add(ModItems.CHACHIA);
+                entries.add(ModItems.KHOMSA);
             })
             .build()
     );

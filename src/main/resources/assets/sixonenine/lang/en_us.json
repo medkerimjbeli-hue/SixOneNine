@@ -3,8 +3,11 @@
   "item.sixonenine.pepper": "Pepper",
   "item.sixonenine.dried_pepper": "Dried Pepper",
   "item.sixonenine.pepper_seeds": "Pepper Seeds",
+  "item.sixonenine.chachia": "Chachia",
+  "item.sixonenine.khomsa": "Khomsa",
   "block.sixonenine.pepper_crop": "Pepper Crop",
   "effect.sixonenine.tharhira": "Tharhira",
+  "effect.sixonenine.warmth": "Warmth",
   "item.minecraft.potion.effect.tharhira_i": "Potion of Tharhira I",
   "item.minecraft.splash_potion.effect.tharhira_i": "Splash Potion of Tharhira I",
   "item.minecraft.lingering_potion.effect.tharhira_i": "Lingering Potion of Tharhira I",
@@ -12,7 +15,5 @@
   "item.minecraft.potion.effect.tharhira_ii": "Potion of Tharhira II",
   "item.minecraft.splash_potion.effect.tharhira_ii": "Splash Potion of Tharhira II",
   "item.minecraft.lingering_potion.effect.tharhira_ii": "Lingering Potion of Tharhira II",
-  "item.minecraft.tipped_arrow.effect.tharhira_ii": "Arrow of Tharhira II",
-  "item.sixonenine.chachia": "Chachia",
-  "effect.sixonenine.warmth": "Warmth"
+  "item.minecraft.tipped_arrow.effect.tharhira_ii": "Arrow of Tharhira II"
 }
