@@ -1,9 +1,9 @@
 {
   "parent": "minecraft:block/orientable",
   "textures": {
-    "top": "minecraft:block/smooth_stone",
-    "front": "minecraft:block/furnace_front_on",
-    "side": "minecraft:block/smooth_stone"
+    "top": "sixonenine:block/tabouna_furnace_top",
+    "front": "sixonenine:block/tabouna_furnace_front",
+    "side": "sixonenine:block/tabouna_furnace_side"
   },
   "light_emission": 13
 }
