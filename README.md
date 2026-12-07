@@ -40,14 +40,28 @@ Tharhira is one custom beneficial status effect that combines:
 
 The effect appears as one status effect in the HUD rather than separate Speed and Haste entries.
 
+
 ### Chachia and Warmth
 
-- Craft a **Chachia** helmet using 5 Red Wool and 1 Dried Pepper in this pattern:
-  - `WWW`
-  - `WDW`
-  - `   `
+The **Chachia** is a traditional Tunisian-inspired helmet.
+
+- **Recipe:** 5 Red Wool and 1 Dried Pepper.
+
+  ```text
+  WWW
+  WDW
+     
+  ```
+  - `W` = Red Wool
+  - `D` = Dried Pepper
+
+- **Armor points:** 3
+- **Durability:** 165 (same as an Iron Helmet)
+- **Enchantability:** 15
+- **Enchantments:** Supports standard helmet enchantments through enchanting tables and anvils, subject to vanilla enchantment restrictions.
 - Wearing the Chachia continuously grants the **Warmth** status effect.
 - Warmth reduces freezing damage by **75%**.
+
 
 ### Brewing
 
@@ -58,13 +72,13 @@ The effect appears as one status effect in the HUD rather than separate Speed an
 
 Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions. No separate custom lingering duration is defined in this version.
 
+
 ## Installation
 
-1. Install **Fabric Loader** for Minecraft 1.21.1.
-2. Install the matching **Fabric API** version.
-3. Download the SixOneNine mod JAR from the project's Releases page.
-4. Place the JAR in your Minecraft `mods` folder.
-5. Launch Minecraft using the Fabric 1.21.1 profile.
+SixOneNine is currently under development. A public playable JAR release is not available yet.
+
+To build and test the mod locally, follow the instructions in **Build from source**.
+
 
 For multiplayer, install the mod and its required dependencies on the server as well as on players' clients where required.
 
