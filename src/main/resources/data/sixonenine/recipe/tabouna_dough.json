@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    { "item": "minecraft:wheat" },
+    { "item": "minecraft:egg" },
+    { "item": "minecraft:water_bucket" }
+  ],
+  "result": {
+    "id": "sixonenine:tabouna_dough",
+    "count": 3
+  }
+}
