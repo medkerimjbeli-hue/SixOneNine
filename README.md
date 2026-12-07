@@ -25,10 +25,19 @@ A Fabric mod for **Minecraft 1.21.1** that introduces Tunisian-inspired food, fa
 |---|---:|---:|---:|
 | Pepper | 0.5 hunger points (¼ hunger bar) | 0.5 | 3 seconds |
 | Harissa | 6 hunger points (3 hunger bars) | 2.5 | 30 seconds |
+| Tbouna Bread | 9 hunger points (4½ hunger bars) | 10 saturation points | — |
+
+### Tabouna cooking
+
+- Craft **3 Tabouna Dough** with 1 Wheat, 1 Egg, and 1 Water Bucket in a shapeless recipe. The empty bucket is returned.
+- Craft the **Tabouna Furnace** with 7 Smooth Stone in a U-shape, like a Composter.
+- The Tabouna Furnace uses the familiar furnace interface: dough goes in the top input slot, flammable fuel goes in the bottom fuel slot, and the finished bread appears in the output slot.
+- Cook **1 Tabouna Dough** to obtain **1 Tbouna Bread**. Cooking time: 200 ticks (10 seconds).
+- Tbouna Bread restores 9 hunger points and 10 saturation points (vanilla Bread restores 5 hunger points and 6 saturation points).
 
 ### Processing and crafting
 
-- Smelt **1 Pepper** in a furnace to obtain **1 Dried Pepper**. Cooking time: 200 ticks (10 seconds).
+- Smelt **1 Pepper** in a vanilla furnace to obtain **1 Dried Pepper**. Cooking time: 200 ticks (10 seconds).
 - Craft **1 Harissa** with **2 Dried Peppers** and **1 Bowl** in a shapeless crafting recipe.
 
 ### Tharhira effect
@@ -91,7 +100,7 @@ Requirements: Java 21 and the included Gradle Wrapper.
 **Windows:**
 
 ```powershell
-.\gradlew.bat build
+.\\gradlew.bat build
 ```
 
 **Linux / macOS:**
