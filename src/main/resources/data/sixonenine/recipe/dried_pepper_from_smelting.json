@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "sixonenine:pepper"
+  },
+  "result": {
+    "id": "sixonenine:dried_pepper"
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

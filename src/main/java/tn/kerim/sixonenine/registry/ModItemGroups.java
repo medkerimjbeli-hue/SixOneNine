@@ -1,0 +1,34 @@
+package tn.kerim.sixonenine.registry;
+
+import tn.kerim.sixonenine.SixOneNine;
+
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.text.Text;
+
+public final class ModItemGroups {
+    public static final ItemGroup SIXONENINE_GROUP = Registry.register(
+        Registries.ITEM_GROUP,
+        SixOneNine.id("619"),
+        FabricItemGroup.builder()
+            .icon(() -> new ItemStack(ModItems.HARISSA))
+            .displayName(Text.literal("619"))
+            .entries((displayContext, entries) -> {
+                entries.add(ModItems.HARISSA);
+                entries.add(ModItems.PEPPER);
+                entries.add(ModItems.PEPPER_SEEDS);
+                entries.add(ModItems.DRIED_PEPPER);
+                entries.add(ModItems.CHACHIA);
+            })
+            .build()
+    );
+
+    private ModItemGroups() {}
+
+    public static void registerItemGroups() {
+        SixOneNine.LOGGER.info("Registering 619 creative tab...");
+    }
+}

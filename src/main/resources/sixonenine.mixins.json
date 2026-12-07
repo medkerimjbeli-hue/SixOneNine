@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "tn.kerim.sixonenine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ExampleMixin",
+    "PlayerEntityMixin",
+    "PotionEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
