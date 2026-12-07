@@ -20,7 +20,7 @@ public class TabounaFurnaceBlock extends FurnaceBlock {
     }
 
     @Override
-    protected MapCodec<? extends FurnaceBlock> getCodec() {
+    protected MapCodec<FurnaceBlock> getCodec() {
         return MapCodec.unit(() -> new TabounaFurnaceBlock(AbstractBlock.Settings.copy(Blocks.FURNACE)));
     }
 
