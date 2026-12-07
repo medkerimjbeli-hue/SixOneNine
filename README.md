@@ -67,7 +67,16 @@ The effect appears as one status effect in the HUD rather than separate Speed an
 
 The **Chachia** is a traditional Tunisian-inspired helmet.
 
-- **Recipe:** 5 Red Wool and 1 Dried Pepper.
+- **Crafting recipe:** 5 Red Wool and 1 Dried Pepper.
+
+  ```text
+  W W W
+  W D W
+       
+  ```
+
+  - `W` = Red Wool
+  - `D` = Dried Pepper
 - **Armor points:** 3
 - **Durability:** 165 (same as an Iron Helmet)
 - **Enchantability:** 15
