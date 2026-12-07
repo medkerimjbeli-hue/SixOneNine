@@ -1,17 +1,97 @@
 {
-"type":"minecraft:block",
-"pools":[
-{"rolls":1,"entries":[{"type":"minecraft:alternatives","children":[
-{"type":"minecraft:item","name":"sixonenine:lemon_leaves","conditions":[{"condition":"minecraft:match_tool","predicate":{"items":"minecraft:shears"}}]},
-{"type":"minecraft:item","name":"sixonenine:lemon_leaves","conditions":[{"condition":"minecraft:match_tool","predicate":{"enchantments":[{"enchantment":"minecraft:silk_touch","levels":{"min":1}}]}}]},
-{"type":"minecraft:item","name":"sixonenine:lemon_tree_sapling","conditions":[{"condition":"minecraft:random_chance","chance":0.05}]}
-]}],"conditions":[{"condition":"minecraft:survives_explosion"}]},
-{"rolls":{"min":0,"max":2},"entries":[{"type":"minecraft:item","name":"minecraft:stick"}],"conditions":[
-{"condition":"minecraft:inverted","term":{"condition":"minecraft:match_tool","predicate":{"items":"minecraft:shears"}}},
-{"condition":"minecraft:inverted","term":{"condition":"minecraft:match_tool","predicate":{"enchantments":[{"enchantment":"minecraft:silk_touch","levels":{"min":1}}]}}},
-{"condition":"minecraft:survives_explosion"},{"condition":"minecraft:random_chance","chance":0.02}]},
-{"rolls":1,"entries":[{"type":"minecraft:item","name":"sixonenine:lemon"}],"conditions":[
-{"condition":"minecraft:inverted","term":{"condition":"minecraft:match_tool","predicate":{"items":"minecraft:shears"}}},
-{"condition":"minecraft:inverted","term":{"condition":"minecraft:match_tool","predicate":{"enchantments":[{"enchantment":"minecraft:silk_touch","levels":{"min":1}}]}}},
-{"condition":"minecraft:survives_explosion"},{"condition":"minecraft:random_chance","chance":0.005}]}
-]}
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "sixonenine:lemon_leaves" }],
+      "conditions": [
+        { "condition": "minecraft:match_tool", "predicate": { "items": "minecraft:shears" } },
+        { "condition": "minecraft:survives_explosion" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "sixonenine:lemon_leaves" }],
+      "conditions": [
+        {
+          "condition": "minecraft:match_tool",
+          "predicate": {
+            "enchantments": [
+              { "enchantment": "minecraft:silk_touch", "levels": { "min": 1 } }
+            ]
+          }
+        },
+        { "condition": "minecraft:survives_explosion" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "sixonenine:lemon_tree_sapling" }],
+      "conditions": [
+        {
+          "condition": "minecraft:inverted",
+          "term": { "condition": "minecraft:match_tool", "predicate": { "items": "minecraft:shears" } }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "enchantments": [
+                { "enchantment": "minecraft:silk_touch", "levels": { "min": 1 } }
+              ]
+            }
+          }
+        },
+        { "condition": "minecraft:random_chance", "chance": 0.05 },
+        { "condition": "minecraft:survives_explosion" }
+      ]
+    },
+    {
+      "rolls": { "min": 0, "max": 2 },
+      "entries": [{ "type": "minecraft:item", "name": "minecraft:stick" }],
+      "conditions": [
+        {
+          "condition": "minecraft:inverted",
+          "term": { "condition": "minecraft:match_tool", "predicate": { "items": "minecraft:shears" } }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "enchantments": [
+                { "enchantment": "minecraft:silk_touch", "levels": { "min": 1 } }
+              ]
+            }
+          }
+        },
+        { "condition": "minecraft:random_chance", "chance": 0.02 },
+        { "condition": "minecraft:survives_explosion" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "sixonenine:lemon" }],
+      "conditions": [
+        {
+          "condition": "minecraft:inverted",
+          "term": { "condition": "minecraft:match_tool", "predicate": { "items": "minecraft:shears" } }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "enchantments": [
+                { "enchantment": "minecraft:silk_touch", "levels": { "min": 1 } }
+              ]
+            }
+          }
+        },
+        { "condition": "minecraft:random_chance", "chance": 0.005 },
+        { "condition": "minecraft:survives_explosion" }
+      ]
+    }
+  ]
+}
