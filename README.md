@@ -1,8 +1,10 @@
 # SixOneNine
 
-A Fabric mod for **Minecraft 1.21.1** that introduces a small Tunisian-inspired food, farming, and potion system.
+**Minecraft. Spicy yet Fresh.**
 
-## Current release
+SixOneNine is a Fabric mod for **Minecraft 1.21.1** that brings Tunisian-inspired food, farming, traditions, and culture into Minecraft.
+
+## Development build
 
 - **Mod ID:** `sixonenine`
 - **Minecraft:** `1.21.1`
@@ -21,14 +23,34 @@ A Fabric mod for **Minecraft 1.21.1** that introduces a small Tunisian-inspired 
 
 ### Food
 
-| Item | Hunger restored | Saturation restored | Tharhira duration |
+| Item | Hunger restored | Saturation | Tharhira duration |
 |---|---:|---:|---:|
 | Pepper | 0.5 hunger points (¼ hunger bar) | 0.5 | 3 seconds |
 | Harissa | 6 hunger points (3 hunger bars) | 2.5 | 30 seconds |
+| Tbouna Bread | 9 hunger points (4½ hunger bars) | 10 | — |
+
+### Tabouna cooking
+
+The Tabouna cooking system is implemented, including its dough, custom furnace, and finished bread.
+
+- Craft **3 Tabouna Dough** with 1 Wheat, 1 Egg, and 1 Water Bucket in a shapeless recipe. The empty bucket is returned.
+- Craft the **Tabouna Furnace** with 8 individual Bricks in this pattern:
+
+  ```text
+  B B B
+  B   B
+  B B B
+  ```
+
+  `B` = Brick
+- Use the Tabouna Furnace like a regular furnace: put dough in the input slot and fuel in the fuel slot.
+- Cook **1 Tabouna Dough** to obtain **1 Tbouna Bread**. Cooking time: 200 ticks (10 seconds).
+- The furnace has custom textures, a lit appearance, and is mineable with a pickaxe.
+- Tbouna Bread restores 9 hunger points and 10 saturation points (vanilla Bread restores 5 hunger points and 6 saturation points).
 
 ### Processing and crafting
 
-- Smelt **1 Pepper** in a furnace to obtain **1 Dried Pepper**. Cooking time: 200 ticks (10 seconds).
+- Smelt **1 Pepper** in a vanilla furnace to obtain **1 Dried Pepper**. Cooking time: 200 ticks (10 seconds).
 - Craft **1 Harissa** with **2 Dried Peppers** and **1 Bowl** in a shapeless crafting recipe.
 
 ### Tharhira effect
@@ -40,28 +62,45 @@ Tharhira is one custom beneficial status effect that combines:
 
 The effect appears as one status effect in the HUD rather than separate Speed and Haste entries.
 
-
 ### Chachia and Warmth
 
 The **Chachia** is a traditional Tunisian-inspired helmet.
 
-- **Recipe:** 5 Red Wool and 1 Dried Pepper.
+- **Crafting recipe:** 5 Red Wool and 1 Dried Pepper.
 
   ```text
-  WWW
-  WDW
-     
+  W W W
+  W D W
+       
   ```
+
   - `W` = Red Wool
   - `D` = Dried Pepper
-
 - **Armor points:** 3
 - **Durability:** 165 (same as an Iron Helmet)
 - **Enchantability:** 15
-- **Enchantments:** Supports standard helmet enchantments through enchanting tables and anvils, subject to vanilla enchantment restrictions.
-- Wearing the Chachia continuously grants the **Warmth** status effect.
+- Supports standard helmet enchantments through enchanting tables and anvils, subject to vanilla enchantment restrictions.
+- Wearing the Chachia continuously grants **Warmth**.
 - Warmth reduces freezing damage by **75%**.
 
+### Khomsa
+
+The **Khomsa** is a Tunisian-inspired protective hand amulet.
+
+- **Recipe:** 4 Lapis Lazuli, 4 Glass Blocks, and 1 Ender Pearl.
+
+  ```text
+  L G L
+  G E G
+  L G L
+  ```
+
+  - `L` = Lapis Lazuli
+  - `G` = Glass Block
+  - `E` = Ender Pearl
+- While a Khomsa is carried in the player's inventory or offhand, vanilla mobs cannot acquire or retain that player as a target from more than **7 blocks** away.
+- The effect applies from any inventory slot; the Khomsa does not need to be held.
+- Moving or dropping the Khomsa out of the inventory disables its protection.
 
 ### Brewing
 
@@ -70,17 +109,21 @@ The **Chachia** is a traditional Tunisian-inspired helmet.
 | Tharhira I | Water Bottle | Dried Pepper | 30 seconds | 15 seconds |
 | Tharhira II | Awkward Potion | Harissa | 3 minutes | 1 minute |
 
-Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions. No separate custom lingering duration is defined in this version.
+Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions.
 
+## Development roadmap
+
+The next planned feature set is:
+
+- [ ] **Lemons** — add the lemon item and its acquisition.
+- [ ] **Lemonade** — a craftable Tunisian-inspired drink.
+- [ ] **Lemonade Brewer** — a dedicated brewing mechanic for the drink.
+
+The feature list will be updated as each system is implemented and tested.
 
 ## Installation
 
 SixOneNine is currently under development. A public playable JAR release is not available yet.
-
-To build and test the mod locally, follow the instructions in **Build from source**.
-
-
-For multiplayer, install the mod and its required dependencies on the server as well as on players' clients where required.
 
 ## Build from source
 
@@ -109,4 +152,6 @@ The built mod JAR is generated in `build/libs/`. Use the regular mod JAR, not th
 
 ## Project status
 
-This is an early development build (`0.1.0`). Features are being tested and refined. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
+The pepper, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Lemon, Lemonade, and the Lemonade Brewer are the next planned features.
+
+This is an active development project. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
