@@ -16,7 +16,7 @@ SixOneNine is a Fabric mod for **Minecraft 1.21.1** that brings Tunisian-inspire
 
 ### Pepper farming
 
-- Obtain your first **Pepper Seeds** by breaking **Short Grass or Tall Grass** while exploring; each block has a **10% chance** to drop seeds.
+- Obtain your first **Pepper Seeds** reliably by crafting **1 Wheat Seed + 1 Red Dye** in a shapeless recipe. Short Grass and Tall Grass also have a **10% chance** to drop Pepper Seeds while exploring.
 - Plant **Pepper Seeds** on farmland.
 - Pepper crops grow through eight stages, like vanilla wheat.
 - Breaking an immature crop drops **1 Pepper Seed**.
@@ -143,6 +143,6 @@ The built mod JAR is generated in `build/libs/`. Use the regular mod JAR, not th
 
 ## Project status
 
-The pepper farming, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Pepper Seeds are obtainable in Survival from Short Grass and Tall Grass.
+The pepper farming, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Pepper Seeds are obtainable in Survival by crafting Wheat Seeds with Red Dye, or as grass drops.
 
 This is an active development project. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
