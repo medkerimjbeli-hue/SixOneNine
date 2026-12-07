@@ -23,6 +23,9 @@ public final class ModItemGroups {
                 entries.add(ModItems.DRIED_PEPPER);
                 entries.add(ModItems.CHACHIA);
                 entries.add(ModItems.KHOMSA);
+                entries.add(ModItems.TABOUNA_DOUGH);
+                entries.add(ModItems.TBOUNA_BREAD);
+                entries.add(ModItems.TABOUNA_FURNACE);
             })
             .build()
     );
