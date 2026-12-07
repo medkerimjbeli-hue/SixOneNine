@@ -2,6 +2,7 @@ package tn.kerim.sixonenine.registry;
 
 import tn.kerim.sixonenine.SixOneNine;
 import tn.kerim.sixonenine.block.PepperCropBlock;
+import tn.kerim.sixonenine.block.TabounaFurnaceBlock;
 
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -14,6 +15,12 @@ public final class ModBlocks {
         Registries.BLOCK,
         SixOneNine.id("pepper_crop"),
         new PepperCropBlock(AbstractBlock.Settings.copy(Blocks.WHEAT))
+    );
+
+    public static final Block TABOUNA_FURNACE = Registry.register(
+        Registries.BLOCK,
+        SixOneNine.id("tabouna_furnace"),
+        new TabounaFurnaceBlock(AbstractBlock.Settings.copy(Blocks.FURNACE).strength(3.5F))
     );
 
     private ModBlocks() {}
