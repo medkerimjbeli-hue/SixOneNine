@@ -1,8 +1,10 @@
 package tn.kerim.sixonenine;
 
 import net.fabricmc.api.ModInitializer;
+
 import net.minecraft.util.Identifier;
 
+import tn.kerim.sixonenine.registry.ModBlockEntities;
 import tn.kerim.sixonenine.registry.ModBlocks;
 import tn.kerim.sixonenine.registry.ModBrewing;
 import tn.kerim.sixonenine.registry.ModEffects;
@@ -21,6 +23,7 @@ public class SixOneNine implements ModInitializer {
     public void onInitialize() {
         ModEffects.registerEffects();
         ModBlocks.registerBlocks();
+        ModBlockEntities.registerBlockEntities();
         ModItems.registerItems();
         ModPotions.registerPotions();
         ModItemGroups.registerItemGroups();
