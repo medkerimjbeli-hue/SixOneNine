@@ -1,8 +1,10 @@
 # SixOneNine
 
-A Fabric mod for **Minecraft 1.21.1** that introduces Tunisian-inspired food, farming, traditions, and culture.
+**Minecraft. Spicy yet Fresh.**
 
-## Current development build
+SixOneNine is a Fabric mod for **Minecraft 1.21.1** that brings Tunisian-inspired food, farming, traditions, and culture into Minecraft.
+
+## Development build
 
 - **Mod ID:** `sixonenine`
 - **Minecraft:** `1.21.1`
@@ -21,18 +23,29 @@ A Fabric mod for **Minecraft 1.21.1** that introduces Tunisian-inspired food, fa
 
 ### Food
 
-| Item | Hunger restored | Saturation restored | Tharhira duration |
+| Item | Hunger restored | Saturation | Tharhira duration |
 |---|---:|---:|---:|
 | Pepper | 0.5 hunger points (¼ hunger bar) | 0.5 | 3 seconds |
 | Harissa | 6 hunger points (3 hunger bars) | 2.5 | 30 seconds |
-| Tbouna Bread | 9 hunger points (4½ hunger bars) | 10 saturation points | — |
+| Tbouna Bread | 9 hunger points (4½ hunger bars) | 10 | — |
 
 ### Tabouna cooking
 
+The Tabouna cooking system is implemented, including its dough, custom furnace, and finished bread.
+
 - Craft **3 Tabouna Dough** with 1 Wheat, 1 Egg, and 1 Water Bucket in a shapeless recipe. The empty bucket is returned.
-- Craft the **Tabouna Furnace** with 7 Smooth Stone in a U-shape, like a Composter.
-- The Tabouna Furnace uses the familiar furnace interface: dough goes in the top input slot, flammable fuel goes in the bottom fuel slot, and the finished bread appears in the output slot.
+- Craft the **Tabouna Furnace** with 8 individual Bricks in this pattern:
+
+  ```text
+  B B B
+  B   B
+  B B B
+  ```
+
+  `B` = Brick
+- Use the Tabouna Furnace like a regular furnace: put dough in the input slot and fuel in the fuel slot.
 - Cook **1 Tabouna Dough** to obtain **1 Tbouna Bread**. Cooking time: 200 ticks (10 seconds).
+- The furnace has its own textures and lit appearance, and is mineable with a pickaxe.
 - Tbouna Bread restores 9 hunger points and 10 saturation points (vanilla Bread restores 5 hunger points and 6 saturation points).
 
 ### Processing and crafting
@@ -76,7 +89,7 @@ The **Khomsa** is a Tunisian-inspired protective hand amulet.
   - `L` = Lapis Lazuli
   - `G` = Glass Block
   - `E` = Ender Pearl
-- While a Khomsa is carried in the player's main inventory or offhand, vanilla mobs cannot acquire or retain that player as a target from more than **7 blocks** away.
+- While a Khomsa is carried in the player's inventory or offhand, vanilla mobs cannot acquire or retain that player as a target from more than **7 blocks** away.
 - The effect applies from any inventory slot; the Khomsa does not need to be held.
 - Moving or dropping the Khomsa out of the inventory disables its protection.
 
@@ -89,6 +102,16 @@ The **Khomsa** is a Tunisian-inspired protective hand amulet.
 
 Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions.
 
+## Development roadmap
+
+The core Tunisian food and utility features are being implemented incrementally. The next planned feature set is:
+
+- [ ] **Lemons** — add the lemon item and its acquisition.
+- [ ] **Lemonade** — craftable Tunisian-inspired drink.
+- [ ] **Lemonade Brewer** — a dedicated brewing mechanic for the drink.
+
+The feature list will be updated as each system is implemented and tested.
+
 ## Installation
 
 SixOneNine is currently under development. A public playable JAR release is not available yet.
@@ -100,7 +123,7 @@ Requirements: Java 21 and the included Gradle Wrapper.
 **Windows:**
 
 ```powershell
-.\\gradlew.bat build
+.\gradlew.bat build
 ```
 
 **Linux / macOS:**
@@ -120,4 +143,6 @@ The built mod JAR is generated in `build/libs/`. Use the regular mod JAR, not th
 
 ## Project status
 
-This is an early development build. Features are being implemented and tested. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
+The pepper, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Lemon, Lemonade, and the Lemonade Brewer are the next planned features.
+
+This is an active development project. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
