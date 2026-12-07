@@ -33,10 +33,15 @@ public abstract class BrewingStandBlockEntityMixin {
         at = @At(value = "INVOKE", target = "Lnet/minecraft/item/ItemStack;isOf(Lnet/minecraft/item/Item;)Z")
     )
     private boolean sixonenine$allowSugarInFuelSlot(ItemStack stack, Item item) {
-        // The brewing inventory validates slot 4 using the Blaze Powder item check.
-        // Sugar is accepted as an additional fuel item; the tick redirect above
-        // limits its actual fuel behavior to the Lemonade Maker.
-        if (item == Items.BLAZE_POWDER) return stack.isOf(Items.SUGAR);
-        return stack.isOf(item);
+        if (item != Items.BLAZE_POWDER) return stack.isOf(item);
+
+        BrewingStandBlockEntity stand = (BrewingStandBlockEntity) (Object) this;
+        World world = stand.getWorld();
+        boolean isLemonadeMaker = world != null
+            && world.getBlockState(stand.getPos()).isOf(ModBlocks.LEMONADE_MAKER);
+
+        // Keep vanilla behavior unchanged: vanilla stands take Blaze Powder;
+        // only the custom Lemonade Maker accepts Sugar.
+        return isLemonadeMaker ? stack.isOf(Items.SUGAR) : stack.isOf(Items.BLAZE_POWDER);
     }
 }
