@@ -25,6 +25,7 @@ public final class ModItemGroups {
                 entries.add(ModItems.TBOUNA_BREAD);
                 entries.add(ModItems.TABOUNA_FURNACE);
                 entries.add(ModItems.LEMON);
+                entries.add(ModItems.LEMON_LEAVES);
                 entries.add(ModItems.LEMON_TREE_SAPLING);
                 entries.add(ModItems.LEMONADE_MAKER);
             }).build()

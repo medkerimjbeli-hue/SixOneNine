@@ -74,6 +74,10 @@ public final class ModItems {
         new Item(new Item.Settings().food(new FoodComponent.Builder()
             .nutrition(3).saturationModifier(0.3F).build()))
     );
+    public static final Item LEMON_LEAVES = Registry.register(
+        Registries.ITEM, SixOneNine.id("lemon_leaves"),
+        new BlockItem(ModBlocks.LEMON_LEAVES, new Item.Settings())
+    );
     public static final Item LEMON_TREE_SAPLING = Registry.register(
         Registries.ITEM, SixOneNine.id("lemon_tree_sapling"),
         new BlockItem(ModBlocks.LEMON_TREE_SAPLING, new Item.Settings())
