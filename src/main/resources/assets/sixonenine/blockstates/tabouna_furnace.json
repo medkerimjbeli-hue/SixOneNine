@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "sixonenine:block/tabouna_furnace" },
+    "facing=east,lit=false": { "model": "sixonenine:block/tabouna_furnace", "y": 90 },
+    "facing=south,lit=false": { "model": "sixonenine:block/tabouna_furnace", "y": 180 },
+    "facing=west,lit=false": { "model": "sixonenine:block/tabouna_furnace", "y": 270 },
+    "facing=north,lit=true": { "model": "sixonenine:block/tabouna_furnace_on" },
+    "facing=east,lit=true": { "model": "sixonenine:block/tabouna_furnace_on", "y": 90 },
+    "facing=south,lit=true": { "model": "sixonenine:block/tabouna_furnace_on", "y": 180 },
+    "facing=west,lit=true": { "model": "sixonenine:block/tabouna_furnace_on", "y": 270 }
+  }
+}

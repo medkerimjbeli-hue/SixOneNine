@@ -16,6 +16,7 @@ SixOneNine is a Fabric mod for **Minecraft 1.21.1** that brings Tunisian-inspire
 
 ### Pepper farming
 
+- Obtain your first **Pepper Seeds** by breaking **Short Grass** while exploring; each block has a **5% chance** to drop seeds.
 - Plant **Pepper Seeds** on farmland.
 - Pepper crops grow through eight stages, like vanilla wheat.
 - Breaking an immature crop drops **1 Pepper Seed**.
@@ -45,7 +46,7 @@ The Tabouna cooking system is implemented, including its dough, custom furnace, 
   `B` = Brick
 - Use the Tabouna Furnace like a regular furnace: put dough in the input slot and fuel in the fuel slot.
 - Cook **1 Tabouna Dough** to obtain **1 Tbouna Bread**. Cooking time: 200 ticks (10 seconds).
-- The furnace has custom textures, a lit appearance, and is mineable with a pickaxe.
+- The furnace has its own textures and lit appearance, and is mineable with a pickaxe.
 - Tbouna Bread restores 9 hunger points and 10 saturation points (vanilla Bread restores 5 hunger points and 6 saturation points).
 
 ### Processing and crafting
@@ -111,16 +112,6 @@ The **Khomsa** is a Tunisian-inspired protective hand amulet.
 
 Gunpowder and Dragon's Breath use the normal vanilla brewing conversions for splash and lingering potions.
 
-## Development roadmap
-
-The next planned feature set is:
-
-- [ ] **Lemons** — add the lemon item and its acquisition.
-- [ ] **Lemonade** — a craftable Tunisian-inspired drink.
-- [ ] **Lemonade Brewer** — a dedicated brewing mechanic for the drink.
-
-The feature list will be updated as each system is implemented and tested.
-
 ## Installation
 
 SixOneNine is currently under development. A public playable JAR release is not available yet.
@@ -129,7 +120,7 @@ SixOneNine is currently under development. A public playable JAR release is not 
 
 Requirements: Java 21 and the included Gradle Wrapper.
 
-**Windows (PowerShell):**
+**Windows:**
 
 ```powershell
 .\gradlew.bat build
@@ -152,6 +143,6 @@ The built mod JAR is generated in `build/libs/`. Use the regular mod JAR, not th
 
 ## Project status
 
-The pepper, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Lemon, Lemonade, and the Lemonade Brewer are the next planned features.
+The pepper farming, food, brewing, Chachia, Khomsa, and complete Tabouna cooking systems are implemented. Pepper Seeds are obtainable in Survival from Short Grass.
 
 This is an active development project. Please report bugs with the Minecraft version, Fabric Loader/Fabric API versions, `latest.log`, and clear reproduction steps.
